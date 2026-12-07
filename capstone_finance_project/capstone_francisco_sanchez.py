@@ -1,7 +1,7 @@
 """
 ISM2411 Capstone — Small-Business Loan Portfolio Analysis
 Author: Francisco Sanchez Brochini
-Date:   [Submission Date]
+Date:   December 6, 2026
 
 Business Questions:
   1. Which industries default the most, and which ones actually make the bank money?
@@ -10,6 +10,7 @@ Business Questions:
   4. If the bank had set a minimum credit score, how much would it have earned?
 
 AI Disclosure: Used AI to help debug and understand certain lines. 
+"""
 
 import pandas as pd
 import matplotlib.pyplot as plt
